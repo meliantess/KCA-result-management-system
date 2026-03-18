@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Forms\CourseForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\KCARESULTSYSTEM.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\ResultEntryForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\StudentForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <DesignData Update="MainForm.vb">
+      <SubType>Form</SubType>
+    </DesignData>
+  </ItemGroup>
+</Project>

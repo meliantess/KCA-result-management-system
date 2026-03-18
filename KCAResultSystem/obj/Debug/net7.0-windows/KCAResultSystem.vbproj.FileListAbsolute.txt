@@ -1,0 +1,10 @@
+C:\Users\Administrator\source\repos\KCAResultSystem\KCAResultSystem\obj\Debug\net7.0-windows\KCAResultSystem.vbproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\KCAResultSystem\KCAResultSystem\obj\Debug\net7.0-windows\KCAResultSystem.CourseForm.resources
+C:\Users\Administrator\source\repos\KCAResultSystem\KCAResultSystem\obj\Debug\net7.0-windows\KCAResultSystem.ResultEntryForm.resources
+C:\Users\Administrator\source\repos\KCAResultSystem\KCAResultSystem\obj\Debug\net7.0-windows\KCAResultSystem.StudentForm.resources
+C:\Users\Administrator\source\repos\KCAResultSystem\KCAResultSystem\obj\Debug\net7.0-windows\KCAResultSystem.MainForm.resources
+C:\Users\Administrator\source\repos\KCAResultSystem\KCAResultSystem\obj\Debug\net7.0-windows\KCAResultSystem.vbproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\KCAResultSystem\KCAResultSystem\obj\Debug\net7.0-windows\KCAResultSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\source\repos\KCAResultSystem\KCAResultSystem\obj\Debug\net7.0-windows\KCAResultSystem.AssemblyInfoInputs.cache
+C:\Users\Administrator\source\repos\KCAResultSystem\KCAResultSystem\obj\Debug\net7.0-windows\KCAResultSystem.AssemblyInfo.vb
+C:\Users\Administrator\source\repos\KCAResultSystem\KCAResultSystem\obj\Debug\net7.0-windows\KCAResultSystem.vbproj.CoreCompileInputs.cache
